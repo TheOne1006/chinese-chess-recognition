@@ -16,6 +16,7 @@
 
 [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TheOne1006/chinese-chess-recognition/blob/main/cchess_reg/examples/run_on_colab.ipynb) cchess_reg 
 
+> [pose_data.zip download]https://drive.google.com/file/d/1z5iIw3M_cpYW9Wyu33RPszoz0HWsQdiM/view?usp=drive_link 
 
 
 ## Pretrained Model
